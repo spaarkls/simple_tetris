@@ -1,0 +1,6 @@
+<map id="brick_game/tetris/fsm.h" name="brick_game/tetris/fsm.h">
+<area shape="rect" id="node1" title="Обработка сигналов от пользователя" alt="" coords="59,5,236,32"/>
+<area shape="rect" id="node2" href="$defines_8h.html" title="Основные константы и макросы для игры Tetris." alt="" coords="5,80,137,107"/>
+<area shape="rect" id="node3" href="$object_8h.html" title="Содержит структуру для хранения информации об игровом состоянии." alt="" coords="162,80,287,107"/>
+<area shape="rect" id="node4" title=" " alt="" coords="183,155,267,181"/>
+</map>

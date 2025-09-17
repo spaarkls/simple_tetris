@@ -1,0 +1,10 @@
+var searchData=
+[
+  ['init_5fbackend_52',['init_backend',['../backend_8c.html#ab5e18a811516c55e72b3eb14640cea9e',1,'init_backend():&#160;backend.c'],['../backend_8h.html#a97a592aa284ad637092a6344b90e8446',1,'init_backend(void):&#160;backend.c']]],
+  ['init_5fcoords_53',['init_coords',['../backend__helper_8c.html#ae5ae0097954d2f5dbe816c279455146c',1,'init_coords(ExtendGameInfo_t *extend_info):&#160;backend_helper.c'],['../backend__helper_8h.html#ae5ae0097954d2f5dbe816c279455146c',1,'init_coords(ExtendGameInfo_t *extend_info):&#160;backend_helper.c']]],
+  ['init_5ffigure_54',['init_figure',['../backend__helper_8c.html#ab8371c3d4f62c12f75b769e65a5a48da',1,'init_figure(ExtendGameInfo_t *extend_info):&#160;backend_helper.c'],['../backend__helper_8h.html#ab8371c3d4f62c12f75b769e65a5a48da',1,'init_figure(ExtendGameInfo_t *extend_info):&#160;backend_helper.c']]],
+  ['init_5ffront_55',['init_front',['../frontend_8c.html#a2f092eaa35cde75952c179b1354ea4d9',1,'init_front(void):&#160;frontend.c'],['../frontend_8h.html#a3a21c15e18db2a3dc43b383dee422687',1,'init_front():&#160;frontend.c']]],
+  ['init_5fgame_5finfo_56',['init_game_info',['../backend__helper_8c.html#a406f31303c9bc070a4a5c7c5720192cf',1,'init_game_info(ExtendGameInfo_t *extend_info):&#160;backend_helper.c'],['../backend__helper_8h.html#a406f31303c9bc070a4a5c7c5720192cf',1,'init_game_info(ExtendGameInfo_t *extend_info):&#160;backend_helper.c']]],
+  ['init_5fstate_57',['init_state',['../backend__helper_8c.html#a9f973f140df6750b71aab37422cf8455',1,'init_state(ExtendGameInfo_t *extend_info):&#160;backend_helper.c'],['../backend__helper_8h.html#a9f973f140df6750b71aab37422cf8455',1,'init_state(ExtendGameInfo_t *extend_info):&#160;backend_helper.c']]],
+  ['is_5foverflow_58',['is_overflow',['../backend__helper_8c.html#ac87950221ee36eefe6f2a81dcda227fb',1,'is_overflow(ExtendGameInfo_t *extend_info):&#160;backend_helper.c'],['../backend__helper_8h.html#a13e6dab786d6657e99ea5c079b151b58',1,'is_overflow(ExtendGameInfo_t *game_info):&#160;backend_helper.c']]]
+];

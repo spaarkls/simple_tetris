@@ -1,0 +1,9 @@
+<map id="brick_game/tetris/fsm.h" name="brick_game/tetris/fsm.h">
+<area shape="rect" id="node1" title="Обработка сигналов от пользователя" alt="" coords="445,5,623,32"/>
+<area shape="rect" id="node2" href="$backend_8h.html" title="Интерфейс функций бэкенда игры Tetris." alt="" coords="360,87,567,114"/>
+<area shape="rect" id="node4" href="$test_8c.html" title="Тесты для библиотеки реализующей управление игры тетрис" alt="" coords="448,169,620,211"/>
+<area shape="rect" id="node5" href="$fsm_8c.html" title=" " alt="" coords="642,87,818,114"/>
+<area shape="rect" id="node6" href="$backend__helper_8h.html" title="Вспомогательные функции для помощи backend.c управления состоянием игры Tetris." alt="" coords="148,80,336,121"/>
+<area shape="rect" id="node3" href="$backend_8c.html" title=" " alt="" coords="218,177,423,203"/>
+<area shape="rect" id="node7" href="$backend__helper_8c.html" title=" " alt="" coords="5,169,193,211"/>
+</map>

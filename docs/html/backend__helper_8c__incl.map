@@ -1,0 +1,16 @@
+<map id="brick_game/tetris/helpers/backend_helper.c" name="brick_game/tetris/helpers/backend_helper.c">
+<area shape="rect" id="node1" title=" " alt="" coords="399,5,587,47"/>
+<area shape="rect" id="node2" href="$backend__helper_8h.html" title="Вспомогательные функции для помощи backend.c управления состоянием игры Tetris." alt="" coords="347,95,481,121"/>
+<area shape="rect" id="node14" href="$backend__object_8h.html" title="Расширенные структуры для управления состоянием игры Tetris." alt="" coords="505,95,640,121"/>
+<area shape="rect" id="node3" title=" " alt="" coords="5,169,68,196"/>
+<area shape="rect" id="node4" title=" " alt="" coords="93,169,151,196"/>
+<area shape="rect" id="node5" title=" " alt="" coords="176,169,260,196"/>
+<area shape="rect" id="node6" title=" " alt="" coords="284,169,355,196"/>
+<area shape="rect" id="node7" title=" " alt="" coords="379,169,449,196"/>
+<area shape="rect" id="node8" title=" " alt="" coords="474,169,538,196"/>
+<area shape="rect" id="node9" title=" " alt="" coords="562,169,637,196"/>
+<area shape="rect" id="node10" href="$fsm_8h.html" title="Обработка сигналов от пользователя" alt="" coords="712,169,783,196"/>
+<area shape="rect" id="node11" href="$defines_8h.html" title="Основные константы и макросы для игры Tetris." alt="" coords="608,244,740,271"/>
+<area shape="rect" id="node12" href="$object_8h.html" title="Содержит структуру для хранения информации об игровом состоянии." alt="" coords="765,244,890,271"/>
+<area shape="rect" id="node13" title=" " alt="" coords="785,319,869,345"/>
+</map>

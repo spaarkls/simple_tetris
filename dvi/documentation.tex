@@ -1,0 +1,131 @@
+\documentclass[a4paper,12pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T2A]{fontenc}
+\usepackage[russian]{babel}
+
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{verbatim}
+
+\begin{document}
+\author{corellam}
+
+\title{Документация для проекта BrickGame v1.0 aka Tetris}
+\date{}
+\maketitle
+
+\section{Введение}
+
+Проект BrickGame v1.0 aka Tetris представляет собой реализацию классической аркадной игры Тетрис с использованием языка программирования C и библиотеки ncurses для терминального интерфейса.
+
+\section{Архитектура проекта}
+
+Ниже представлена структура каталогов проекта с кратким описанием назначения каждого модуля:
+
+\begin{verbatim}
++-- brick_game
+|   +-- tetris
+|       +-- backend.c
+|       +-- backend.h
+|       +-- backend_helper.c
+|       +-- backend_helper.h
+|       +-- backend_object.h
+|       +-- fsm.c
+|       +-- fsm.h
+|       +-- include
+|       |   +-- defines.h
+|       |   +-- object.h
+|       |   +-- tetris.h
+|       +-- tests
+|           +-- test.c
+|           +-- test.h
++-- gui
+|   +-- cli
+|       +-- frontend.c
+|       +-- frontend.h
++-- main.c
++-- Makefile
+\end{verbatim}
+
+\subsection{Описание модулей}
+
+\begin{itemize}[label=--]
+    \item \textbf{brick\_game/tetris/backend.c}: реализация логики игры, управление состояниями и потоками.
+    \item \textbf{brick\_game/tetris/backend.h}: предоставление интерфейса для взаимодействия с состоянием игры.
+    \item \textbf{brick\_game/tetris/backend\_helper.c}: реализация функций для помощи реализации backend игры.
+    \item \textbf{brick\_game/tetris/backend\_helper.h}: интерфейс для помощи основному backend.
+    \item \textbf{brick\_game/tetris/backend\_object.h}: расширенные структуры данных, включая ExtendGameInfo\_t.
+    \item \textbf{brick\_game/tetris/fsm.c / fsm.h}: конечный автомат для управления состояниями игры и действиями пользователя.
+    \item \textbf{brick\_game/tetris/include/object.h / defines.h}: базовые структуры данных и константы.
+    \item \textbf{brick\_game/tetris/tests}: unit-тесты для проверки всех функций проекта.
+    \item \textbf{gui/cli/frontend.c / frontend.h}: визуализация игрового поля, статистики и окна паузы через ncurses.
+    \item \textbf{main.c}: запуск программы и инициализация фронтенда и бэкенда.
+    \item \textbf{Makefile}: сборка проекта, запуск тестов, установка и генерация отчётов.
+\end{itemize}
+
+\section{Сборка проекта}
+
+Проект использует систему сборки \texttt{make} с Makefile, включающим следующие цели:
+
+\begin{itemize}
+    \item \texttt{all}: Сборка проекта.
+    \item \texttt{install}: Установка программы в систему.
+    \item \texttt{uninstall}: Удаление программы из системы.
+    \item \texttt{clean}: Очистка временных файлов и папок.
+    \item \texttt{dvi}: Создание файла DVI.
+    \item \texttt{dist}: Создание архива с исходниками для распространения.
+\end{itemize}
+
+\section{Требования к среде выполнения}
+
+Проект предполагает использование языка программирования C11, компилятора gcc и библиотеки ncurses для терминального интерфейса.
+
+\section{Инструкции по установке и запуску}
+
+\begin{enumerate}
+    \item \textbf{Установка зависимостей:}
+        \begin{itemize}
+            \item Убедитесь, что установлен компилятор gcc.
+            \item Установите библиотеку ncurses.
+        \end{itemize}
+    \item \textbf{Сборка проекта:}
+        \begin{itemize}
+            \item Выполните \texttt{make all}.
+        \end{itemize}
+    \item \textbf{Установка:}
+        \begin{itemize}
+            \item Выполните \texttt{make install}.
+        \end{itemize}
+\end{enumerate}
+
+\section{Использование программы}
+
+\begin{enumerate}
+    \item \textbf{Управление:}
+        \begin{itemize}
+            \item Стрелки влево/вправо - перемещение фигуры.
+            \item Стрелка вниз - ускорение падения.
+            \item z - поворот фигуры.
+            \item p - пауза / продолжение.
+            \item q - выход из игры.
+        \end{itemize}
+    \item \textbf{Механики игры:}
+        \begin{itemize}
+            \item Вращение и перемещение фигур.
+            \item Показ следующей фигуры.
+            \item Уничтожение заполненных линий.
+            \item Завершение игры при достижении верхней границы поля.
+        \end{itemize}
+    \item \textbf{Завершение игры:}
+        \begin{itemize}
+            \item Игра завершается при достижении верхней границы игрового поля.
+        \end{itemize}
+\end{enumerate}
+
+\section{Тестирование}
+
+Проект включает unit-тесты с использованием библиотеки \texttt{check}. Покрытие тестами составляет не менее 80\%.
+
+\end{document}
+

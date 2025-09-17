@@ -1,0 +1,8 @@
+<map id="brick_game/tetris/backend.h" name="brick_game/tetris/backend.h">
+<area shape="rect" id="node1" title="Интерфейс функций бэкенда игры Tetris." alt="" coords="55,5,261,32"/>
+<area shape="rect" id="node2" title=" " alt="" coords="30,80,105,107"/>
+<area shape="rect" id="node3" href="$fsm_8h.html" title="Обработка сигналов от пользователя" alt="" coords="129,80,187,107"/>
+<area shape="rect" id="node5" href="$object_8h.html" title="Содержит структуру для хранения информации об игровом состоянии." alt="" coords="162,155,287,181"/>
+<area shape="rect" id="node4" href="$defines_8h.html" title="Основные константы и макросы для игры Tetris." alt="" coords="5,155,137,181"/>
+<area shape="rect" id="node6" title=" " alt="" coords="183,229,267,256"/>
+</map>

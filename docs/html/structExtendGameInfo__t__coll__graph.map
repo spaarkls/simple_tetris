@@ -1,0 +1,5 @@
+<map id="ExtendGameInfo_t" name="ExtendGameInfo_t">
+<area shape="rect" id="node1" title="Расширенная структура для управления состоянием игры Tetris." alt="" coords="29,109,172,136"/>
+<area shape="rect" id="node2" href="$structCoords__t.html" title="Структура для хранения координат на игровом поле." alt="" coords="5,5,84,32"/>
+<area shape="rect" id="node3" href="$structGameInfo__t.html" title="Структура для хранения информации об игровом процессе." alt="" coords="109,5,207,32"/>
+</map>

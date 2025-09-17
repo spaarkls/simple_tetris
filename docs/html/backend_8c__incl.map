@@ -1,0 +1,17 @@
+<map id="brick_game/tetris/backend.c" name="brick_game/tetris/backend.c">
+<area shape="rect" id="node1" title=" " alt="" coords="276,5,482,32"/>
+<area shape="rect" id="node2" href="$backend_8h.html" title="Интерфейс функций бэкенда игры Tetris." alt="" coords="60,80,148,107"/>
+<area shape="rect" id="node8" href="$backend__helper_8h.html" title="Вспомогательные функции для помощи backend.c управления состоянием игры Tetris." alt="" coords="286,80,472,107"/>
+<area shape="rect" id="node15" href="$backend__object_8h.html" title="Расширенные структуры для управления состоянием игры Tetris." alt="" coords="496,80,683,107"/>
+<area shape="rect" id="node3" title=" " alt="" coords="22,155,96,181"/>
+<area shape="rect" id="node4" href="$fsm_8h.html" title="Обработка сигналов от пользователя" alt="" coords="120,155,179,181"/>
+<area shape="rect" id="node6" href="$object_8h.html" title="Содержит структуру для хранения информации об игровом состоянии." alt="" coords="7,229,132,256"/>
+<area shape="rect" id="node5" href="$defines_8h.html" title="Основные константы и макросы для игры Tetris." alt="" coords="162,229,294,256"/>
+<area shape="rect" id="node7" title=" " alt="" coords="28,304,112,331"/>
+<area shape="rect" id="node9" title=" " alt="" coords="724,155,786,181"/>
+<area shape="rect" id="node10" title=" " alt="" coords="203,155,262,181"/>
+<area shape="rect" id="node11" title=" " alt="" coords="286,155,370,181"/>
+<area shape="rect" id="node12" title=" " alt="" coords="394,155,465,181"/>
+<area shape="rect" id="node13" title=" " alt="" coords="489,155,560,181"/>
+<area shape="rect" id="node14" title=" " alt="" coords="584,155,648,181"/>
+</map>

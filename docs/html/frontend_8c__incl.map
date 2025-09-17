@@ -1,0 +1,8 @@
+<map id="gui/cli/frontend.c" name="gui/cli/frontend.c">
+<area shape="rect" id="node1" title="Реализация функций визуализации игры Tetris." alt="" coords="163,5,293,32"/>
+<area shape="rect" id="node2" href="$frontend_8h.html" title="Функции для визуализации игры Tetris через ncurses." alt="" coords="133,80,222,107"/>
+<area shape="rect" id="node6" title=" " alt="" coords="247,80,313,107"/>
+<area shape="rect" id="node3" href="$defines_8h.html" title="Основные константы и макросы для игры Tetris." alt="" coords="5,155,165,196"/>
+<area shape="rect" id="node4" href="$object_8h.html" title="Содержит структуру для хранения информации об игровом состоянии." alt="" coords="189,155,349,196"/>
+<area shape="rect" id="node5" title=" " alt="" coords="227,244,311,271"/>
+</map>

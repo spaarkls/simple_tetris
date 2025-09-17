@@ -1,0 +1,5 @@
+<map id="brick_game/tetris/backend.h" name="brick_game/tetris/backend.h">
+<area shape="rect" id="node1" title="Интерфейс функций бэкенда игры Tetris." alt="" coords="111,5,318,32"/>
+<area shape="rect" id="node2" href="$backend_8c.html" title=" " alt="" coords="5,87,211,114"/>
+<area shape="rect" id="node3" href="$test_8c.html" title="Тесты для библиотеки реализующей управление игры тетрис" alt="" coords="235,80,407,121"/>
+</map>
